@@ -5,25 +5,25 @@ class Cejel < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/BargLabs/cejel/releases/download/v0.7.1/cejel-Darwin-arm64",
+      url "https://github.com/BargLabs/cejel/releases/download/v0.7.2/cejel-Darwin-arm64",
           using: :nounzip
-      sha256 "90abab7ee3baa7369531659c6eef914ad24dacab123d7f77c58ca44f1f16dbe0"
+      sha256 "53a804db29e207c64e953851153e453b4817868f58b10d0e2ee7ed5689044b29"
     else
-      url "https://github.com/BargLabs/cejel/releases/download/v0.7.1/cejel-Darwin-x86_64",
+      url "https://github.com/BargLabs/cejel/releases/download/v0.7.2/cejel-Darwin-x86_64",
           using: :nounzip
-      sha256 "07f0134bac6b87726cf40aeb1589db5cb026b9e244846b2c82970563a604eed4"
+      sha256 "1807ec8029d6a372dd9c2f3d55cfedffc1efc0f814b61c004022a0f945afdcb9"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/BargLabs/cejel/releases/download/v0.7.1/cejel-Linux-aarch64",
+      url "https://github.com/BargLabs/cejel/releases/download/v0.7.2/cejel-Linux-aarch64",
           using: :nounzip
-      sha256 "a72fd3a1ffc678c0931e45f8298ca2eb53095eaa14c96f6851ff05d8bac4622d"
+      sha256 "aaf063bc66f38a90262f112550622ed08fceef5c537a28e7458912b14592016e"
     else
-      url "https://github.com/BargLabs/cejel/releases/download/v0.7.1/cejel-Linux-x86_64",
+      url "https://github.com/BargLabs/cejel/releases/download/v0.7.2/cejel-Linux-x86_64",
           using: :nounzip
-      sha256 "437ae35976fcc9d77e6fa1994b6e17fca4a191c585154f75ae10ea1e261b2d65"
+      sha256 "94ce135559558380ffab67114e51f5926a4ebb2b6572d9de1c922fab111db203"
     end
   end
 
